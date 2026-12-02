@@ -1,4 +1,4 @@
-# Onur Önel — Software Development Portfolio
+# Onur Önel
 
 Software developer trained in **Java back-end development, web, Android, SQL and data analytics** through the Algonquin College Computer Programming program (2022–2024).
 
@@ -30,27 +30,7 @@ This repository collects my program work. Four featured projects are documented 
 | Design | OOP · Strategy, Abstract Factory, MVP and DAO patterns · layered architecture · UML | [coursework/java](coursework/java/) |
 | Tools | Git · Maven · Gradle · Linux · CMake | — |
 
-## Key technical decisions
 
-- **Integration tests against the real API.** The ACME test suite calls the deployed service over HTTP, so security, JSON serialization and persistence are tested together instead of being mocked. → [tests](projects/acme-college-rest-api/src/test/java/acmecollege/)
-- **No plain-text passwords.** User credentials are stored as PBKDF2 hashes, and every endpoint declares which roles may call it. → [ACME API](projects/acme-college-rest-api/#key-technical-decisions)
-- **UI driven by the database.** In the Android app, Room returns `LiveData`, so the message list updates itself after every change, and database writes run off the UI thread. → [Android Chat Room](projects/android-chat-room/#key-technical-decisions)
-- **Reducing noise before modelling.** In the crash analysis, sparse categories were merged (injury classes 5 → 3, traffic-control devices 17 → 5) and columns more than 40% empty were dropped before training. → [Chicago analysis](projects/chicago-crash-analysis/#data-and-preparation)
-
-## Running the projects
-
-Each project README has full instructions. Quick start:
-
-```bash
-# ACME College REST API: JDK 17 + Maven; needs MySQL 8 and Payara 5 to run
-cd projects/acme-college-rest-api && mvn package -DskipTests
-
-# Android Chat Room: JDK 17 + Android SDK
-cd projects/android-chat-room && ./gradlew assembleDebug
-
-# Bash scripts
-cd projects/bash-scripts && ./exam_stats.sh 1:Ann:90 2:Bob:55 && cat stats.txt
-```
 
 ## Repository structure
 
