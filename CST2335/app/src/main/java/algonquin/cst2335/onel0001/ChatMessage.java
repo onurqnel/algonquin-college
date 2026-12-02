@@ -4,7 +4,7 @@ import androidx.room.ColumnInfo;
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 
-// Chat mesajı verilerini temsil eden sınıf
+// Room entity representing a single chat message
 @Entity
 public class ChatMessage {
     @PrimaryKey(autoGenerate = true)
@@ -17,24 +17,21 @@ public class ChatMessage {
     @ColumnInfo(name = "SendOrReceive")
     protected boolean isSentButton;
 
-    // ChatMessage sınıfının yapıcı metodu
     public ChatMessage(String message, String timeSent, boolean isSentButton) {
         this.message = message;
         this.timeSent = timeSent;
         this.isSentButton = isSentButton;
     }
 
-    // Mesajı döndüren bir get metodu
     public String getMessage() {
         return message;
     }
 
-    // Gönderim zamanını döndüren bir get metodu
     public String getTimeSent() {
         return timeSent;
     }
 
-    // Gönderilmiş butonun durumunu döndüren bir get metodu
+    // true = sent by the user, false = received
     public boolean isSentButton() {
         return isSentButton;
     }
