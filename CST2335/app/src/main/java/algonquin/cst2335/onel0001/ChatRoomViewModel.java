@@ -5,11 +5,10 @@ import androidx.lifecycle.ViewModel;
 
 import java.util.ArrayList;
 
-// Chat odası verilerini yöneten ViewModel sınıfı
+// Survives configuration changes; holds the currently selected message
 public class ChatRoomViewModel extends ViewModel {
     private final MutableLiveData<ArrayList<ChatMessage>> messages = new MutableLiveData<>();
 
-    // Mesajları içeren MutableLiveData nesnesini döndüren bir get metodu
     public MutableLiveData<ArrayList<ChatMessage>> getMessages() {
         return messages;
     }
