@@ -4,8 +4,6 @@ Software developer trained in **Java back-end development, web, Android, SQL and
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/onuronel13/)
 
-This repository collects my program work. Four featured projects are documented with their own README and can be browsed as source; the rest of the coursework is archived by subject.
-
 ## Featured projects
 
 | Project | What it is | Stack | Highlights | My role |
